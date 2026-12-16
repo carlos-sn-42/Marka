@@ -1,0 +1,322 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f5f6fa;
+    color: #222;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* MENU */
+
+header {
+    background-color: #101828;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00c2ff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.ativo {
+    color: #00c2ff;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background-color: #00a9e8;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #007db5;
+    transform: translateY(-3px);
+}
+
+/* BANNER INICIAL */
+
+.banner {
+    min-height: 500px;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 20, 40, 0.95),
+        rgba(10, 20, 40, 0.4)
+    ),
+    url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1600")
+    center/cover;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.banner-conteudo {
+    max-width: 550px;
+}
+
+.banner h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* SOBRE A EMPRESA */
+
+.sobre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 10%;
+}
+
+.sobre-texto {
+    max-width: 600px;
+}
+
+.sobre h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.sobre h2 span {
+    color: #009fe3;
+}
+
+.sobre p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.sobre-card {
+    background-color: #101828;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    min-width: 300px;
+    box-shadow: 0 5px 20px #0002;
+}
+
+.sobre-card h3 {
+    margin-bottom: 25px;
+    color: #00c2ff;
+}
+
+.sobre-card p {
+    margin-bottom: 12px;
+}
+
+/* DESTAQUE */
+
+.destaque {
+    background-color: #101828;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.destaque h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.destaque p {
+    margin-bottom: 25px;
+}
+
+/* PÁGINA DE PRODUTOS */
+
+.produtos-banner {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #e8f7ff;
+}
+
+.produtos-banner h2 {
+    font-size: 38px;
+    color: #101828;
+    margin-bottom: 15px;
+}
+
+.produtos-banner p {
+    font-size: 18px;
+    color: #555;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 70px 8%;
+}
+
+.produto-card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #0001;
+    transition: 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #0002;
+}
+
+.produto-imagem {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.produto-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.produto-card h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #101828;
+}
+
+.produto-card p {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.produto-card h4 {
+    color: #009fe3;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* MENSAGEM FINAL */
+
+.mensagem {
+    background-color: #e8f7ff;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.mensagem h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #101828;
+}
+
+.mensagem p {
+    color: #555;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #101828;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner {
+        min-height: 400px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .banner h2 {
+        font-size: 40px;
+    }
+
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-card {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .produtos {
+        padding: 40px 15px;
+    }
+
+    .produto-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
